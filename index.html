@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Parisienne&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="quizApp.css">
+    <title>Quiz App</title>
+</head>
+<body>
+    <div class="quiz-container">
+        <h1>Quiz App</h1>
+
+        <div class="quiz-score flex">
+            <span id="correct-score"></span>/<span id="total-question"></span>
+        </div>
+
+        <div class="quiz-question">
+            <h2 id="question"> Question will appear here</h2>
+
+            <div id="answer-btns">
+                <button class="btn" id="btn"> Option 1</button>
+                <button class="btn" id="btn"> Option 2</button>
+                <button class="btn" id="btn"> Option 3</button>
+                <button class="btn" id="btn"> Option 4</button>
+            </div>
+            <button id="next-btn">Next</button>
+        </div>         
+         <!-- <p class="score" id="score">Score: 0</p>  -->
+          <button id="restart-btn">Restart Quiz</button>
+    </div>
+    <script src="quizApp.js"></script>
+</body> 
+</html>
+
