@@ -72,26 +72,24 @@ function checkAnswer(selectedOptionElement) {
 
   // 1. Loop through all buttons to show feedback
   allButtons.forEach(btn => {
-    btn.disabled = true; // Stop further clicks
+    btn.disabled = true;
 
-    // Always show the correct answer in green
+    // shows the correct answer in green
     if (btn.textContent === correctAnswer) {
       btn.classList.add('correct-border');
     }
 
-    // If THIS specific button was the user's choice and it's wrong, make it red
-    // Note: We are comparing the actual HTML Elements here
     if (btn === selectedOptionElement && btn.textContent !== correctAnswer) {
       btn.classList.add('incorrect-border');
     }
   });
 
-  // 2. Update Score (using the text of the selected element)
+  // Update the Score 
   if (selectedOptionElement.textContent === correctAnswer) {
     correctScore++;
     _correctScore.textContent = correctScore;
   }
-  // 3. Show Navigation
+  // Shows Navigation
   nextBtn.style.display = "block";
 }
 
@@ -102,7 +100,7 @@ nextBtn.addEventListener('click', () => {
         nextBtn.style.display = "none";
         startQuiz(); 
     } else {
-        // Trigger the result screen when 10 questions are done
+        // Triggers the result screen when 10 questions are done
         showResult();
     }
 });
@@ -115,16 +113,14 @@ function showResult() {
 }
 
 restartBtn.addEventListener('click', () => {
-    // 1. Reset the logic variables
+    // Reset the logic variables
     correctScore = 0;
     askedCount = 0;
     
-    // 2. Reset the UI text
+    //Reset the UI text
     _correctScore.textContent = 0;
     
-    // 3. Toggle buttons and start over
+    //Toggle buttons and start over
     restartBtn.style.display = "none";
-
-    // restartBtn.style.display = "none";
     startQuiz(); 
 });
