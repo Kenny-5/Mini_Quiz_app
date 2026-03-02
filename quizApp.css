@@ -35,30 +35,35 @@ html{
 body {
   background-color: var(--bg-light);
   font-family: var(--font-family);
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  min-height: 100vh;       
+  margin: 0;
 }
 
 .quiz-container {
   background: var(--bg-light);
   border: 5px solid var(--secondary-dark);
   border-radius: 12px;
-  margin:2rem auto 0;
   padding: 2rem;
-  max-width: 600px;
-  width: 95%;
+  max-width: 600px; 
+  width: 90%;
   box-shadow: 0 8px 20px rgba(73, 78, 67, 0.5); 
-  word-wrap: break-word; 
-  overflow: hidden;
+  /* word-wrap: break-word;  */
+  /* overflow: hidden; */
 }
 
 .quiz-container h1 {
   font-size: 2.5rem;
   font-weight: 600;
   border-bottom: 1px solid #333;
-  padding-bottom: 3rem ;
+  padding-bottom: 2rem ;
 }
 
 .quiz-question{
-  padding: 2rem 0;
+  padding: 1rem 0;
+  text-align: center;
   /* letter-spacing: -2px;
   font-size: 1.8; */
 }
@@ -67,7 +72,9 @@ body {
   color:var(--tertiary-base);
   font-weight: 600;
   line-height: 1.5;
+  text-align: left;
 }
+
 
 .quiz-score{
   display: flex;
@@ -76,11 +83,27 @@ body {
   color: var(--tertiary-light);
   font-weight: 600;
   font-size: 2rem;
-  margin: 2rem auto;
-  gap: 2px;
-  width: 100px;
-  height: 50px;
+  margin: 1rem auto;
+  padding: 0.5rem 1rem;
+  gap: 1px;
+  width: fit-content;
+
   border: 1px solid var(--tertiary-dark);
+}
+
+.quiz-question .category {
+  display: inline-block; 
+  background-color: var(--tertiary-base);
+  color: var(--bg-light);
+  font-size: 1.2rem; 
+  font-weight: 500;   
+  letter-spacing: 1px;
+  border-radius: 5px;   
+  padding: 0.8rem;
+  margin: 1rem auto;   
+  border: none;
+  /* text-align: center; */
+  display: table;
 }
 
 .btn{
@@ -148,16 +171,24 @@ body {
 
 @media (max-width: 480px) {
   html {
-    font-size: 50%;
+    font-size: 60%;
   }
 
   .quiz-container {
-    border-width: 5px; 
-    padding: 1.5rem;
-    margin-top: 3rem;
+    border-width: 3px; 
+    padding: 1.2rem;
+    margin: 0;
+    width: 95%;
   }
 
   .quiz-container h1 {
     font-size: 2rem;
+    padding-bottom: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .btn {
+    padding: 1.4rem 1rem; 
+    margin-bottom: 0.8rem;
   }
 }
