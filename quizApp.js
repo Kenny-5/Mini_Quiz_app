@@ -1,3 +1,4 @@
+// https://opentdb.com/api.php?amount=10&category=1
 const questionText = document.getElementById('question');
 const buttons = document.getElementById('answer-btns');
 const nextBtn = document.getElementById('next-btn');

@@ -50,8 +50,6 @@ body {
   max-width: 600px; 
   width: 90%;
   box-shadow: 0 8px 20px rgba(73, 78, 67, 0.5); 
-  /* word-wrap: break-word;  */
-  /* overflow: hidden; */
 }
 
 .quiz-container h1 {
@@ -64,8 +62,7 @@ body {
 .quiz-question{
   padding: 1rem 0;
   text-align: center;
-  /* letter-spacing: -2px;
-  font-size: 1.8; */
+
 }
 
 .quiz-question h2{
@@ -87,7 +84,6 @@ body {
   padding: 0.5rem 1rem;
   gap: 1px;
   width: fit-content;
-
   border: 1px solid var(--tertiary-dark);
 }
 
@@ -127,17 +123,17 @@ body {
 }
 
 .btn.selected {
-    background-color: var(--secondary-dark);
-    color: white;
-    border-color: var(--tertiary-light);
+  background-color: var(--secondary-dark);
+  color: white;
+  border-color: var(--tertiary-light);
 }
 
 .correct-border {
-    border: 3px solid var(--green-color) !important; 
+  border: 3px solid var(--green-color) !important; 
 }
 
 .incorrect-border {
-    border: 3px solid var(--red-color) !important; 
+  border: 3px solid var(--red-color) !important; 
 }
 
 #next-btn {
@@ -159,36 +155,29 @@ body {
 }
 
 #restart-btn {
-    display: none;
-    background: var(--tertiary-base);
-    color: white;
-    padding: 1rem 2rem;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-    margin: 2rem auto;
+  display: none;
+  background: var(--tertiary-base);
+  color: white;
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 2rem auto;
 }
 
 @media (max-width: 480px) {
   html {
-    font-size: 60%;
+    font-size: 56.25%;
   }
 
-  .quiz-container {
-    border-width: 3px; 
-    padding: 1.2rem;
-    margin: 0;
-    width: 95%;
-  }
+.quiz-container {
+  border-width: 5px;
+  padding: 1.5rem;
+  margin-top: 1.5rem;
+}
 
-  .quiz-container h1 {
-    font-size: 2rem;
-    padding-bottom: 1rem;
-    margin-bottom: 1.5rem;
-  }
+.quiz-container h1 {
+  font-size: 2rem;
+}
 
-  .btn {
-    padding: 1.4rem 1rem; 
-    margin-bottom: 0.8rem;
-  }
 }
